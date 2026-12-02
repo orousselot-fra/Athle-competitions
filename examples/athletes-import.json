@@ -1,0 +1,9 @@
+{
+  "athletes": [
+    { "firstName": "Lina", "lastName": "Martin", "category": "BE", "sex": "F" },
+    { "firstName": "Noah", "lastName": "Bernard", "category": "BE", "sex": "M" },
+    { "firstName": "Inès", "lastName": "Robert", "category": "MI", "sex": "F" },
+    { "firstName": "Lucas", "lastName": "Petit", "category": "MI", "sex": "M" },
+    { "firstName": "Emma", "lastName": "Durand", "category": "PO", "sex": "F" }
+  ]
+}

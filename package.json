@@ -1,0 +1,13 @@
+{
+  "name": "athle-competition",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PWA multi-clubs pour la gestion des compétitions d'athlétisme",
+  "dependencies": {
+    "@netlify/blobs": "10.7.11"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

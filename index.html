@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#075985">
+  <meta name="description" content="Gestion mobile des athlètes et des résultats de compétitions d'athlétisme.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Athlé Compét">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Athlé Compétition</title>
+</head>
+<body>
+  <div id="app-shell">
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">ATHLÉTISME</p>
+        <h1 id="page-title">Tableau de bord</h1>
+      </div>
+      <button id="install-button" class="icon-button install-button hidden" type="button" aria-label="Installer l'application" title="Installer l'application">
+        <span aria-hidden="true">↓</span>
+      </button>
+    </header>
+
+    <main id="app" tabindex="-1">
+      <section class="loading-card" aria-live="polite">
+        <span class="loader"></span>
+        <p>Chargement des barèmes…</p>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navigation principale">
+      <button type="button" data-route="dashboard" class="active" aria-label="Accueil">
+        <span class="nav-icon" aria-hidden="true">⌂</span><span>Accueil</span>
+      </button>
+      <button type="button" data-route="athletes" aria-label="Athlètes">
+        <span class="nav-icon" aria-hidden="true">♟</span><span>Athlètes</span>
+      </button>
+      <button type="button" data-route="competitions" aria-label="Compétitions">
+        <span class="nav-icon" aria-hidden="true">⚑</span><span>Compétitions</span>
+      </button>
+      <button type="button" data-route="exports" aria-label="Résultats">
+        <span class="nav-icon" aria-hidden="true">⇧</span><span>Résultats</span>
+      </button>
+    </nav>
+  </div>
+
+  <dialog id="modal" class="modal">
+    <form method="dialog" class="modal-frame" id="modal-frame">
+      <header class="modal-header">
+        <div><p class="eyebrow" id="modal-eyebrow"></p><h2 id="modal-title"></h2></div>
+        <button class="icon-button" value="cancel" aria-label="Fermer" type="submit">×</button>
+      </header>
+      <div id="modal-body" class="modal-body"></div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input id="import-file" type="file" accept="application/json" hidden>
+  <input id="bulk-import-file" type="file" accept=".csv,.json,text/csv,application/json" hidden>
+  <script src="./app.js" defer></script>
+</body>
+</html>

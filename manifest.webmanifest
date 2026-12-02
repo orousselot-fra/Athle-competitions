@@ -1,0 +1,17 @@
+{
+  "name": "Athlé Compétition",
+  "short_name": "Athlé Compét",
+  "description": "Gérer les athlètes, engagements, performances et points triathlon pendant les compétitions.",
+  "lang": "fr-FR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7fafc",
+  "theme_color": "#075985",
+  "categories": ["sports", "productivity"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

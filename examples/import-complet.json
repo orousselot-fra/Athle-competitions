@@ -1,0 +1,24 @@
+{
+  "clubName": "Athlé Exemple",
+  "athletes": [
+    { "id": "athlete-lina", "firstName": "Lina", "lastName": "Martin", "category": "BE", "sex": "F" },
+    { "id": "athlete-noah", "firstName": "Noah", "lastName": "Bernard", "category": "BE", "sex": "M" }
+  ],
+  "competitions": [
+    {
+      "id": "competition-hiver",
+      "name": "Meeting hivernal",
+      "date": "2027-01-16",
+      "location": "Gymnase municipal",
+      "venueType": "Salle",
+      "format": "triathlon",
+      "eventIds": ["50m", "long", "shot"],
+      "participants": [
+        { "athleteId": "athlete-lina", "eventIds": ["50m", "long", "shot"] },
+        { "athleteId": "athlete-noah", "eventIds": ["50m", "long", "shot"] }
+      ],
+      "results": []
+    }
+  ],
+  "customEvents": []
+}
